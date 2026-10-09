@@ -15,7 +15,7 @@ Provides instructions on how to get the "Welcome" dashboard with widgets on your
 4. **Edit the app.db file:** 
    * Open `app.db` using an SQLite editor.
    * Head over to the `tbl_iconinfo_...` table.
-   * Find the entry with the titleId `NPXS40053`.
+   * Find the entry with the titleId `NPXS40063`.
    * Locate the `visible` variable in that same index and change its value from `0` to `1`. Save the file.
 5. **Upload & Apply Changes:** Re-upload the modified `app.db` file back to `/system_data/priv/mms` on your console.
 6. **Home screen:** Log out and log back in on your PS5. You should now be met with the Welcome section!<img width="3840" height="2160" alt="20260815_004524_00189209" src="https://github.com/user-attachments/assets/2ccca21a-83b6-4f6b-a10b-c6339d22f665" />
